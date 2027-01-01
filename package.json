@@ -7,7 +7,7 @@
   "type": "module",
   "browser": "./src/main.js",
   "devDependencies": {
-    "@rollup/plugin-virtual": "^3.0.3",
+    "@rollup/plugin-virtual": "^3.1.0",
     "rollup": "^4.68.9"
   },
   "scripts": {
